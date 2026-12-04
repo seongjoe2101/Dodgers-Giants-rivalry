@@ -58,5 +58,5 @@ code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 스트림릿 주소:https://armangle-vftnxza4rr25ubzpscntyl.streamlit.app/
 
 
-https://docs.google.com/presentation/d/1pGJbzUqoIG29oH4LUM88gPGXxC_qII66I38EnlWqrHk/edit?usp=sharing
+
 
