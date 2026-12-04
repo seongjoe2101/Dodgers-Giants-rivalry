@@ -58,6 +58,5 @@ code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 스트림릿 주소:https://armangle-vftnxza4rr25ubzpscntyl.streamlit.app/
 
 
-
-<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/867fc7ac-2e9d-428e-8a57-9077ac97b507" />
+https://github.com/st20726/Arm_angle
 
